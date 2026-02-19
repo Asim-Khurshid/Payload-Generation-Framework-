@@ -1,0 +1,8 @@
+payloadgen/
+    __init__.py
+    cli.py
+    core.py
+    encoders.py
+    obfuscators.py
+    modules/
+        __init__.py

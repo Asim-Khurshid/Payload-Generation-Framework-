@@ -1,0 +1,2 @@
+2026-02-19 11:41:32 - test_logger - INFO - [logger.py:66] - Test info message
+2026-02-19 11:41:32 - test_logger - WARNING - [logger.py:70] - Test warning message
